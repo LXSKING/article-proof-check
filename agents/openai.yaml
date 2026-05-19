@@ -1,0 +1,4 @@
+interface:
+  display_name: "Article Proof Check"
+  short_description: "SCI proof-stage final check"
+  default_prompt: "Use $article-proof-check to review this SCI proof with proof-stage minimal-change feedback."
