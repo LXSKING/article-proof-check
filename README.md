@@ -52,7 +52,6 @@
 
 该报告是中文 Markdown 审校报告，包含审校范围、问题总览、维度检查结果、逐条反馈、修改清单、作者确认清单和二次核查。英文 manuscript evidence、suggested replacement text 和 location evidence 保留英文原文。
 
-不要单独生成 `article-proof-check-action-list.md` 或 `article-proof-check-author-confirmation.md`。
 
 ## 报告结构
 
@@ -169,7 +168,6 @@ The formal deliverable is always one Markdown file:
 
 The report is a Chinese Markdown review report. It includes 审校范围, 问题总览, 维度检查结果, 逐条反馈, 修改清单, 作者确认清单, and 二次核查. English manuscript evidence, suggested replacement text, and location evidence remain in English/source language.
 
-Do not create separate `article-proof-check-action-list.md` or `article-proof-check-author-confirmation.md` files.
 
 ## Report Structure
 
